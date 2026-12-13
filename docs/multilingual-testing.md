@@ -1,5 +1,9 @@
 # My multilingual testing plan
 
+Not many people building with AI write and speak six languages fluently. I've lived for years in those countries, so I know the culture and how people think in their own language. Instead of hiring a different person for every language or two, why not a human LLM? I'm an asset, not a student. 💁🏻‍♀️
+
+A translator checks whether the words match. I catch whether the sentence would ever leave a native speaker's mouth: the rhythm, the slang, the thing that makes it sound human instead of processed. That's not a language skill, it's a life skill, and no amount of prompt engineering replicates it.
+
 I write in seven languages, and I would like to use that to test Grok in ways that a single-language tester cannot. This is my plan, written as a set of everyday situations from my own work.
 
 ## The languages
