@@ -57,7 +57,7 @@ I am not a developer. I am a business owner who uses Grok agents every day, and 
 
 ## Languages
 
-I write in seven languages. I speak German, Swiss German, Portuguese (both Portugal and Brazil), Spanish and English. I have intermediate Italian, and I read and write French. My spoken French is rusty, but it is coming back. This means I can test Grok in all of these languages, including Swiss German, which few testers can.
+I write in seven languages. I speak German, Swiss German, Portuguese (both Portugal and Brazil), Spanish and English. Italian: conversational fluency verified with native speakers, continuously refined through daily use. French: strong foundation from gymnasium-level top marks in spoken French, rebuilding active production through daily practice. This means I can test Grok in all of these languages, including Swiss German, which few testers can.
 
 Not many people building with AI write and speak six languages fluently, and I've lived for years in those countries. A translator checks whether the words match; I catch whether a sentence would ever leave a native speaker's mouth. Instead of hiring a different person for every language or two, why not a human LLM?
 
