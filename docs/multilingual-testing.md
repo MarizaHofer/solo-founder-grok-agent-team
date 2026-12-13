@@ -14,8 +14,8 @@ I write in seven languages, and I would like to use that to test Grok in ways th
 - **Portuguese from Brazil**
 - **Spanish**
 - **English**
-- **Italian** (intermediate)
-- **French** (I read and write it; my spoken French is rusty but coming back)
+- **Italian:** conversational fluency verified with native speakers; continuously refined through daily use.
+- **French:** strong foundation from gymnasium-level top marks in spoken French; rebuilding active production through daily practice.
 
 ## What I plan to test
 
