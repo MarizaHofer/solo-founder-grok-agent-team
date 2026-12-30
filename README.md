@@ -78,3 +78,7 @@ As an autistic person, languages are one of my savant strengths.
 ---
 
 *Always building. Always automating.*
+
+---
+
+<p align="center"><sub>© Mariza Hofer. All rights reserved.</sub></p>
